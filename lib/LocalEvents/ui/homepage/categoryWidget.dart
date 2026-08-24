@@ -1,0 +1,45 @@
+import 'package:coolapp/LocalEvents/model/category.dart';
+import 'package:coolapp/LocalEvents/styleGuide.dart';
+import 'package:coolapp/LocalEvents/ui/app_state.dart';
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+class CategoryWidget extends StatelessWidget {
+  final Category? category;
+
+  const CategoryWidget({super.key, this.category});
+
+  @override
+  Widget build(BuildContext context) {
+    final appState = Provider.of<AppState>(context);
+    final isSelected = appState.selectedCategoryId == category?.categoryId;
+    return Container(
+      width: 90,
+      height: 90,
+      decoration: BoxDecoration(
+        border: Border.all(
+          color: isSelected ? Colors.white : Color(0x99FFFFFF),
+          width: 3,
+        ),
+        borderRadius: const BorderRadius.all(Radius.circular(16)),
+        color: isSelected ? Colors.white : Colors.transparent,
+      ),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: <Widget>[
+          Icon(
+            category?.icon ?? Icons.category,
+            color: isSelected ? Theme.of(context).primaryColor : Colors.white,
+            size: 40,
+          ),
+          const SizedBox(height: 10),
+          Text(
+            category?.name ?? 'Unknown',
+            style: isSelected ? selectedCategoryTextStyle : categoryTextStyle,
+          ),
+        ],
+      ),
+    );
+  }
+}

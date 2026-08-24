@@ -1,0 +1,9 @@
+{
+    "post":{
+        "url":"","title":"API"
+    },
+    "user":[
+       { "id":1,"username":"dara","password":"123"},
+       { "id":2,"username":"sok","password":"123"}
+    ]
+}
