@@ -138,7 +138,7 @@ class Home extends StatelessWidget {
         //local event
         "homeLocalEvent": (context) => HomepageLocalEventScreen(),
       },
-      initialRoute: 'homeLocalEvent',
+      initialRoute: 'page-view',
     );
   }
 }

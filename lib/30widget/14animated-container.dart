@@ -37,7 +37,7 @@ class _animatedContainerScreenState extends State<animatedContainerScreen> {
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onTap: _movedBox,
+      onTap: _expandbox,
       child: Scaffold(
         backgroundColor: Colors.deepPurple[200],
         body: Center(

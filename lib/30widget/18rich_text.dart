@@ -23,9 +23,16 @@ class _RichTextScreenState extends State<RichTextScreen> {
                 children: [
                   TextSpan(
                     text: 'Coca',
-                    style: TextStyle(fontWeight: FontWeight.bold),
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                      color: Colors.red,
+                    ),
                   ),
-                  TextSpan(text: 'coca is sweet . '),
+
+                  TextSpan(
+                    text: 'coca is sweet3 . ',
+                    style: TextStyle(color: Colors.black),
+                  ),
                 ],
               ),
             ),
