@@ -27,6 +27,9 @@ import 'package:coolapp/30widget/6image_asset.dart';
 import 'package:coolapp/30widget/7grid_view.dart';
 import 'package:coolapp/30widget/8gesture_detector.dart';
 import 'package:coolapp/30widget/9bottom-nav-bar.dart';
+import 'package:coolapp/GetX/getx.dart';
+import 'package:coolapp/GetX2/screens/home_getx_screen.dart';
+import 'package:coolapp/Http/httpScreen.dart';
 import 'package:coolapp/LocalEvents/ui/homepage/homepage.dart';
 import 'package:coolapp/flutterlesson/18PassingDataBetweenscreen.dart';
 import 'package:coolapp/flutterlesson/19listview_search.dart';
@@ -38,8 +41,8 @@ import 'package:coolapp/flutterlesson/23GridList.dart';
 import 'package:coolapp/flutterlesson/24Tabbar.dart';
 import 'package:coolapp/flutterlesson/25SnackBar.dart';
 import 'package:coolapp/30widget/26DragDropList.dart';
-import 'package:coolapp/flutterlesson/27GetStorage/GetStorage.dart';
-import 'package:coolapp/flutterlesson/27GetStorage/createdata.dart';
+import 'package:coolapp/flutterlesson/26GetStorage/GetStorage.dart';
+import 'package:coolapp/flutterlesson/26GetStorage/createdata.dart';
 import 'package:coolapp/flutterlesson/2RowColumn.dart';
 import 'package:coolapp/flutterlesson/3Login.dart';
 import 'package:coolapp/flutterlesson/4example.dart';
@@ -59,20 +62,21 @@ import 'package:coolapp/flutterlesson/17Listview_builder.dart';
 import 'package:get_storage/get_storage.dart';
 import 'package:flutter/material.dart';
 
+
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-
   await GetStorage.init();
-
   runApp(const Home());
 }
 
 class Home extends StatelessWidget {
   const Home({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+
       routes: {
         // 30 widget
         "container": (context) => ContainerScreen(),
@@ -106,8 +110,8 @@ class Home extends StatelessWidget {
         "slidable": (context) => SlidableScreen(),
         "slideToWidget": (context) => SlideWidgetScreen(),
 
-        //other
-        'mywidget': (context) => MyWidget(),
+        // other
+        "mywidget": (context) => MyWidget(),
         "rowandcolumn": (context) => RownANDColumn(),
         "login": (context) => MyLogin(),
         "example4": (context) => Example4s(),
@@ -135,10 +139,20 @@ class Home extends StatelessWidget {
         "get-storage": (context) => GetStorageScreen(),
         "create-data-get-storage": (context) => CreateDataScreen(),
 
-        //local event
+        // local event
         "homeLocalEvent": (context) => HomepageLocalEventScreen(),
+        
+        // getx
+        "getx": (context) => GetXScreen(),
+
+        // http
+        "http": (context) => HttpScreen(),
+
+        // getx2
+        "getx2": (context) => HomeGetxScreen(),
       },
-      initialRoute: 'page-view',
+
+      initialRoute: "getx",
     );
   }
 }

@@ -1,27 +1,29 @@
 class Event {
-  final String? imagePath,
-      title,
-      description,
-      location,
-      duration,
-      punchLine1,
-      punchLine2;
-  final List? categoryIds, galleryImaged;
+  final String imagePath;
+  final String title;
+  final String description;
+  final String location;
+  final String duration;
+  final String punchLine1;
+  final String punchLine2;
+  final List<int> categoryIds;
+  final List<String> galleryImages;
+
   Event({
-    this.imagePath,
-    this.title,
-    this.description,
-    this.location,
-    this.duration,
-    this.punchLine1,
-    this.punchLine2,
-    this.categoryIds,
-    this.galleryImaged,
+    required this.imagePath,
+    required this.title,
+    required this.description,
+    required this.location,
+    required this.duration,
+    required this.punchLine1,
+    required this.punchLine2,
+    required this.categoryIds,
+    this.galleryImages = const [],
   });
 }
 
 final fiveKmRunEvent = Event(
-  imagePath: "assets/",
+  imagePath: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205",
   title: "5 kilometer downtown run",
   description: "",
   location: "",
@@ -30,9 +32,10 @@ final fiveKmRunEvent = Event(
   punchLine2: "",
   categoryIds: [0, 1],
 );
+
 final cookingEvent = Event(
-  imagePath: "assets/",
-  title: "5 kilometer downtown run",
+  imagePath: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205",
+  title: "Cooking event",
   description: "",
   location: "",
   duration: "",
@@ -40,9 +43,10 @@ final cookingEvent = Event(
   punchLine2: "",
   categoryIds: [0, 1],
 );
+
 final musicConcert = Event(
-  imagePath: "assets/",
-  title: "5 kilometer downtown run",
+  imagePath: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205",
+  title: "Music concert",
   description: "",
   location: "",
   duration: "",
@@ -52,8 +56,8 @@ final musicConcert = Event(
 );
 
 final golfCompetition = Event(
-  imagePath: "assets/",
-  title: "5 kilometer downtown run",
+  imagePath: "https://images.unsplash.com/photo-1517457373958-b7bdd4587205",
+  title: "Golf competition",
   description: "",
   location: "",
   duration: "",
@@ -61,3 +65,5 @@ final golfCompetition = Event(
   punchLine2: "",
   categoryIds: [0, 1],
 );
+
+final events = [fiveKmRunEvent, cookingEvent, musicConcert, golfCompetition];

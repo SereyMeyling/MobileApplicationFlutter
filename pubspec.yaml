@@ -39,6 +39,7 @@ dependencies:
   flutter_slidable: ^4.0.1
   slide_to_act: ^2.0.1
   provider: ^6.1.5+1
+  get: ^4.7.3
 
 dev_dependencies:
   flutter_test:

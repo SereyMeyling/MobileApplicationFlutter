@@ -1,0 +1,20 @@
+-google ->appicon
+-iphone and android
+-generate
+
+
+
+------------for ios-------------
+-ios
+-runner
+-Assets.xcassets
+-AppIcon.appiconset <- delete this folder and drop the file we get from appicon website to it
+
+------for android----------------
+-android
+-app
+-src
+-main
+-res
+-delete all name mipmap-.. <-delete this folder and drop the file we get from appicon website to it
+
